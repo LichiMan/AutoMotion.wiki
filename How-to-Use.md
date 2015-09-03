@@ -4,7 +4,7 @@ Created by ChevyRay on September 26th, 2013 at UnityPatterns
 # Features
 * Position, rotation, and scale tweening
 * Support for both linear and curved motion
-* Several built-in ease types as well as AnimationCurve support
+* Several built-in ease types as well as [AnimationCurve](http://docs.unity3d.com/Documentation/ScriptReference/AnimationCurve.html) support
 * Loop and wave values, vectors, and quaternions
 
 # How to Use
@@ -20,10 +20,10 @@ Alternatively, to tween from the position instead of to it (reverse tween), you 
     StartCoroutine(transform.RotateFrom(targetRotation, 0.5f));
     StartCoroutine(transform.ScaleFrom(targetRotation, 0.5f));
 ### Eased Motion
-You can alternatively pass in another parameter, and easing function, to modify how the tween moves. These are located in the Ease class.
+You can alternatively pass in another parameter, and easing function, to modify how the tween moves. These are located in the **Ease** class.
 
     StartCoroutine(transform.MoveFrom(targetPosition, 0.5f, Ease.ElasticOut));
-If you want to select your ease type from the inspector, you can also use the EaseType enum.
+If you want to select your ease type from the inspector, you can also use the **EaseType** enum.
 
     using UnityEngine;
     using System.Collections;
@@ -40,7 +40,7 @@ If you want to select your ease type from the inspector, you can also use the Ea
         }
     }
 ### Animation Curves
-You can easily create custom curves using Unity’s built-in AnimationCurve class and passing in its Evaluate() method as the ease function to a tween.
+You can easily create custom curves using Unity’s built-in [AnimationCurve](http://docs.unity3d.com/Documentation/ScriptReference/AnimationCurve.html) class and passing in its Evaluate() method as the ease function to a tween.
 
     using UnityEngine;
     using System.Collections;
